@@ -38,4 +38,18 @@ On held-out simulated scenes, Vision2Radio reduces PG mean absolute error by app
 
 
 
-If you find this project useful, please consider starring ⭐ the repository to follow future updates.
+## Citation
+
+Please cite the [paper](https://arxiv.org/abs/2612.07512) if you use this work:
+
+```bibtex
+@misc{wen2026vision2radiogeneralizableradiopropagation,
+      title={Vision2Radio: Generalizable Radio Propagation Prediction from Multi-View Images}, 
+      author={Chaozheng Wen and Chenghong Bian and Hongze Chen and Yumeng Zhang and Jiajia Guo and Jun Zhang},
+      year={2026},
+      eprint={2612.07512},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.07512}, 
+}
+```
